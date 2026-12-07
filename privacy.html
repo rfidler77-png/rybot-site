@@ -24,44 +24,94 @@
 <main>
   <img src="app-icon.svg" width="56" height="56" alt="">
   <h1>RyBot privacy policy</h1>
-  <p class="meta">Last updated October 21, 2026 · <a href="terms.html">Terms</a></p>
-
+  <p class="meta">Last updated December 7, 2026 · <a href="terms.html">Terms</a></p>
   <div class="card">
     <h2>What RyBot is</h2>
-    <p>RyBot is a private assistant run by the Fidler family on a computer in our home. It is not a public service: only family members invited by the owner can sign in. The RyBot Family app connects to that home computer (the family's RyBot server); it has no accounts or servers of its own.</p>
-
-    <h2>What data it uses</h2>
+    <p>RyBot is a private assistant run by the Fidler family on a computer in our home. It is not a public service: only family members invited by the owner can sign in. The RyBot Family iPhone app connects only to that home computer (the family's RyBot server). The app has no accounts or servers of its own, no ads, no analytics or tracking, and no in-app purchases.</p>
+  </div>
+  <div class="card">
+    <h2>What data we collect, and how</h2>
     <ul>
-      <li><strong>What you send a helper:</strong> your messages, and any photos, files, voice recordings or dictation you add to them.</li>
-      <li><strong>Your sign-in:</strong> your email address (for family members invited by email), the name of each device you pair, and a notification token so your phone can get alerts.</li>
-      <li><strong>Connected Google accounts (optional):</strong> when a family member connects a Google account, RyBot can read and act on that person's Gmail, Google Calendar and Google Drive, only to do what that person (or a parent, for a child's helpers) asks. Each person connects their own account and can disconnect it at any time.</li>
-      <li><strong>Reports:</strong> if you report a helper's reply, the reply, your reason and who reported it are kept for the parents.</li>
+      <li><strong>What you send a helper.</strong> The messages you type, the text of anything you dictate, and any photos or files you choose to add to a message. You enter these in the app, and the app sends them to the family's RyBot server. Dictation is turned into text on your iPhone by Apple's on-device speech recognition; the app doesn't send your voice recording.</li>
+      <li><strong>Your answers in chats.</strong> Your answers to a helper's questions and the Quick Replies you tap.</li>
+      <li><strong>Your sign-in.</strong> Your email address (for family members invited by email), the name of each device you pair, and a notification token so your phone can get alerts. These are created when a parent invites you and you sign in.</li>
+      <li><strong>What helpers keep.</strong> The family's server stores your conversations. Helpers may also save short notes from earlier chats (their "memory"), for example a preference you mentioned, so they can help you better later.</li>
+      <li><strong>Background a parent writes.</strong> The parent who runs RyBot can write background for the helpers, for example family members' names and preferences.</li>
+      <li><strong>Connected Google accounts (optional).</strong> If a family member connects a Google account, RyBot can read and act on that person's Gmail, Google Calendar and Google Drive, only to do what that person (or a parent, for a child's helpers) asks. Each person connects their own account and can disconnect it at any time.</li>
+      <li><strong>Reports.</strong> If you report a helper's reply, we keep the reply, your reason, and who reported it, for the parents.</li>
+      <li><strong>Technical data.</strong> To keep RyBot secure and working, the family's server keeps basic records such as the app and computer versions, sign-in and security timestamps, rate-limit counts, and error messages with secrets removed.</li>
     </ul>
-
-    <h2>AI services that process your data</h2>
-    <p>RyBot's helpers use AI to reply. To answer you, the family's RyBot server sends what you send a helper (messages, photos, files and voice), together with the earlier messages in that conversation and the helper's instructions, to the AI service that helper uses, and receives its reply:</p>
+    <p>The app doesn't collect your location, contacts, health data, or advertising identifiers, and it never reads anything on your iPhone that you don't choose to send.</p>
+  </div>
+  <div class="card">
+    <h2>How we use it</h2>
+    <p>We use this data only to run RyBot for the family:</p>
     <ul>
-      <li><strong>Anthropic (Claude)</strong> is the AI service RyBot's helpers use by default. Anthropic processes this data to create the response, under its <a href="https://www.anthropic.com/legal/commercial-terms">commercial terms</a> and <a href="https://www.anthropic.com/legal/privacy">privacy policy</a>.</li>
-      <li><strong>Other AI services the family chooses:</strong> the family's server owner chooses which AI service each helper uses. A helper can instead use a model running on the family's own computer (which sends nothing outside the home) or another provider's model, which then receives the same kinds of data under that provider's terms.</li>
-      <li><strong>OpenAI, for Live calls:</strong> if you start a Live voice call with a helper, your voice and the call's conversation are sent to OpenAI's realtime voice service to hear and speak; the app tells you before your first call.</li>
+      <li>to let helpers write replies and do what you ask;</li>
+      <li>to keep conversations, so you can pick up where you left off on any family device;</li>
+      <li>to save a helper's notes and to name conversations automatically;</li>
+      <li>to send you notifications;</li>
+      <li>to show parents reports and items waiting for their approval;</li>
+      <li>to keep RyBot secure and fix problems.</li>
     </ul>
-    <p>The app asks for your agreement before your first message is sent to a helper, and you can read this again in the app under Settings → About → AI and your data. Google data is sent to an AI service only when you ask a helper to use it (for example, "summarize my unread email"), and then only what that request needs.</p>
-
-    <h2>Where it is kept</h2>
-    <p>Messages, connected-account tokens and files stay on the family's own computer at home. Tokens are stored encrypted. Nothing is sold, shared with advertisers, or used to train AI models by RyBot. Apart from the AI service a helper uses, Google (for connected accounts) and Apple (to deliver notifications), nothing is sent to anyone else.</p>
-
+    <p>We don't sell your data, use it for advertising, share it with data brokers, or use it to track you. We don't use it to train AI models.</p>
+  </div>
+  <div class="card">
+    <h2>Third-party AI services: what is shared, with whom, and when</h2>
+    <p>RyBot's helpers are powered by AI from other companies. <strong>The app asks for your permission before anything you write can be sent.</strong> The first time you open your chats, a screen called "Allow RyBot to send your chats to an AI service?" names the company and lists what is sent. Nothing is sent until you tap <strong>Allow</strong>. If you tap <strong>Don't Allow</strong>, chat is turned off. You can review your answer, stop sharing, or allow it again at any time in the app under <strong>Settings → Privacy → AI and your data</strong>.</p>
+    <p>Once you allow it, here is what the family's RyBot server sends to the AI service a helper uses, so the AI service can write the helper's reply:</p>
+    <ul>
+      <li>your message, and the photos or files you added to it (when that helper's AI can read them);</li>
+      <li>earlier messages in the same conversation, and relevant parts of earlier conversations with that helper;</li>
+      <li>your answers to the helper's questions;</li>
+      <li>the helper's instructions, its saved notes, and the background the parent wrote;</li>
+      <li>the current date and time on the family's computer.</li>
+    </ul>
+    <p>The family's server may also send recent messages to the same AI service in the background, to save helper notes and to give a conversation a short title.</p>
+    <p><strong>Which AI services.</strong> The parent who runs RyBot chooses an AI service for each helper. The app's permission screen names the service(s) your family's helpers use.</p>
+    <ul>
+      <li><strong>Anthropic (Claude)</strong> is the AI service RyBot's helpers use by default, and the one our demo household uses. Anthropic receives the data listed above through its API, processes it to create the response, and handles it under its Commercial Terms and privacy policy. Anthropic's commercial terms say API data isn't used to train its models.</li>
+      <li><strong>Other AI services the parent chooses.</strong> A helper may instead use OpenAI (ChatGPT), Google (Gemini) or another provider. That provider then receives the same kinds of data, for the same purpose. A helper can also use a model running on the family's own computer, which sends nothing outside the home.</li>
+      <li><strong>Google data</strong> (Gmail, Calendar, Drive) is sent to a helper's AI service only when someone asks that helper to use it (for example, "summarize my unread email"), and then only what that request needs.</li>
+      <li><strong>Spoken replies (optional).</strong> If a parent turns on spoken replies, the text of a helper's reply is sent to the voice service the parent chose, to turn it into audio.</li>
+    </ul>
+    <p><strong>Equal protection.</strong> We send data to AI services only through business or API accounts, under terms that limit how the provider may use it and that require confidentiality and security protections at least as strong as this policy. For example, Anthropic's commercial terms say API data isn't used to train its models. Data is sent over encrypted (HTTPS) connections.</p>
+    <p><strong>Stopping sharing.</strong> If you stop sharing in Settings, the app sends nothing more. Data an AI service already received stays under that service's terms. To remove your messages from the family's computer, use Delete my account (below).</p>
+  </div>
+  <div class="card">
+    <h2>Other places data goes</h2>
+    <p>Apart from the AI services above, data goes only to:</p>
+    <ul>
+      <li><strong>Google</strong>, for a connected Google account;</li>
+      <li><strong>Apple</strong>, to deliver notifications;</li>
+      <li><strong>Tailscale</strong> or <strong>Cloudflare</strong>, which carry encrypted traffic between your phone and the family's computer when it's reached over the internet (for example, away from home). They pass the connection along and don't keep copies of your conversations.</li>
+    </ul>
+    <p>Nothing is sent to anyone else.</p>
+  </div>
+  <div class="card">
+    <h2>Where data is kept</h2>
+    <p>Messages, files, helper notes and connected-account tokens stay on the family's own computer at home. Tokens are stored encrypted. The app keeps only what it needs to show your chats and stay signed in, and it keeps sign-in secrets in the iPhone Keychain.</p>
+  </div>
+  <div class="card">
     <h2>Google user data</h2>
-    <p>RyBot's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. Google user data is used only to provide the feature the person asked for, is not used to train AI models, and reaches an AI service only as described above.</p>
-
+    <p>RyBot's use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. Google user data is used only to provide the feature the person asked for, is not used to train AI models, and reaches an AI service only as described above.</p>
+  </div>
+  <div class="card">
     <h2>Children</h2>
-    <p>Kids can use RyBot only after a parent invites them. Parents can see the family's helpers and conversations, choose which AI service each helper uses, receive reports of helper replies, and remove a child's account.</p>
-
+    <p>Kids can use RyBot only after a parent invites them. Kids see the same AI permission screen as everyone else and can tap Don't Allow; we encourage them to ask a parent if they aren't sure. Parents can see the family's helpers and conversations, choose which AI service each helper uses, receive reports of helper replies, approve anything that spends money, and remove a child's account.</p>
+  </div>
+  <div class="card">
     <h2>Deleting your account and data</h2>
-    <p>In the app, go to Settings → Delete my account. This signs out every device signed in as you and removes their notification tokens, disconnects your Google accounts (revoking RyBot's access at Google), removes you from the family's sign-in list, deletes the helpers only you could see with all their conversations, deletes the conversations only you wrote in, and replaces each of your messages in shared family conversations with "Message removed". Reports you made stay for the parents without your name. The owner runs RyBot on their own computer, so they remove their data by removing RyBot from that computer.</p>
-    <p>You can also disconnect your Google account in RyBot under your profile, or at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
-
+    <p>In the app, go to <strong>Settings → Delete my account</strong>. This signs out every device signed in as you and removes their notification tokens. It disconnects your Google accounts (revoking RyBot's access at Google) and removes you from the family's sign-in list. It deletes the helpers only you could see, along with all their conversations, and deletes the conversations only you wrote in. Each of your messages in shared family conversations is replaced with "Message removed". Reports you made stay for the parents without your name. The owner runs RyBot on their own computer, so they remove their data by removing RyBot from that computer.</p>
+    <p>You can also disconnect your Google account in RyBot under your profile, or at myaccount.google.com/permissions.</p>
+  </div>
+  <div class="card">
+    <h2>Changes</h2>
+    <p>If we change this policy, we'll update the date above. If a change affects what is sent to an AI service, the app will ask for your permission again.</p>
+  </div>
+  <div class="card">
     <h2>Contact</h2>
-    <p>Ryan Fidler · <a href="mailto:rfidler77@gmail.com">rfidler77@gmail.com</a> · <a href="support.html">Support</a></p>
+    <p>Ryan Fidler · rfidler77@gmail.com · <a href="support.html">Support</a></p>
   </div>
   <footer><a href="terms.html">Terms</a> · <a href="support.html">Support</a></footer>
 </main>
