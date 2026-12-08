@@ -24,7 +24,7 @@
 <main>
   <img src="app-icon.svg" width="56" height="56" alt="">
   <h1>RyBot privacy policy</h1>
-  <p class="meta">Last updated December 7, 2026 · <a href="terms.html">Terms</a></p>
+  <p class="meta">Last updated December 8, 2026 · <a href="terms.html">Terms</a></p>
   <div class="card">
     <h2>What RyBot is</h2>
     <p>RyBot is a private assistant run by the Fidler family on a computer in our home. It is not a public service: only family members invited by the owner can sign in. The RyBot Family iPhone app connects only to that home computer (the family's RyBot server). The app has no accounts or servers of its own, no ads, no analytics or tracking, and no in-app purchases.</p>
@@ -38,6 +38,7 @@
       <li><strong>What helpers keep.</strong> The family's server stores your conversations. Helpers may also save short notes from earlier chats (their "memory"), for example a preference you mentioned, so they can help you better later.</li>
       <li><strong>Background a parent writes.</strong> The parent who runs RyBot can write background for the helpers, for example family members' names and preferences.</li>
       <li><strong>Connected Google accounts (optional).</strong> If a family member connects a Google account, RyBot can read and act on that person's Gmail, Google Calendar and Google Drive, only to do what that person (or a parent, for a child's helpers) asks. Each person connects their own account and can disconnect it at any time.</li>
+      <li><strong>A helper's browser (if a parent turns it on).</strong> A parent can give a helper its own web browser, which runs on the family's computer at home. When you open that browser in the app, the family's computer sends the app live pictures of its pages. If you take control, the taps, scrolls and typing you make go to that browser and to the websites you open in it. Websites you sign in to in that browser keep their usual cookies and sign-ins there, on the family's computer.</li>
       <li><strong>Reports.</strong> If you report a helper's reply, we keep the reply, your reason, and who reported it, for the parents.</li>
       <li><strong>Technical data.</strong> To keep RyBot secure and working, the family's server keeps basic records such as the app and computer versions, sign-in and security timestamps, rate-limit counts, and error messages with secrets removed.</li>
     </ul>
@@ -65,7 +66,8 @@
       <li>earlier messages in the same conversation, and relevant parts of earlier conversations with that helper;</li>
       <li>your answers to the helper's questions;</li>
       <li>the helper's instructions, its saved notes, and the background the parent wrote;</li>
-      <li>the current date and time on the family's computer.</li>
+      <li>the current date and time on the family's computer;</li>
+      <li>if a helper works in its browser or on a computer: what is on that screen (page text and pictures of the page) while the helper works there. This can include pages someone opened, and what they typed, while controlling the helper's browser.</li>
     </ul>
     <p>The family's server may also send recent messages to the same AI service in the background, to save helper notes and to give a conversation a short title.</p>
     <p><strong>Which AI services.</strong> The parent who runs RyBot chooses an AI service for each helper. The app's permission screen names the service(s) your family's helpers use.</p>
@@ -79,18 +81,32 @@
     <p><strong>Stopping sharing.</strong> If you stop sharing in Settings, the app sends nothing more. Data an AI service already received stays under that service's terms. To remove your messages from the family's computer, use Delete my account (below).</p>
   </div>
   <div class="card">
+    <h2>A helper's browser and the computer view</h2>
+    <p>The app's computer view shows a helper's own web browser. It is not a remote desktop for your computer, phone or other devices.</p>
+    <ul>
+      <li><strong>Where it runs.</strong> The browser runs on the family's RyBot computer at home. The app connects only to that computer, never to any other computer or device.</li>
+      <li><strong>What the app receives.</strong> Pictures of the browser's pages, sent from the family's computer to the app while you have the view open. The app shows them and doesn't save them; nothing is kept on your iPhone after you leave the view. The family's computer doesn't record the live view.</li>
+      <li><strong>The helper's own step record.</strong> When a helper itself works in its browser, the family's computer keeps a record of its steps, with a screenshot of each, so the family can check what it did. It stays on that computer, has size limits (200 MB per conversation), and older records are removed automatically.</li>
+      <li><strong>When you take control.</strong> The first time, the app explains what you are controlling. Your taps, scrolls and typing go to the helper's browser on the family's computer and to the websites you open. They are not sent to an AI service at that moment, but the helper (and its AI service, as listed above) can see that browser's pages when it works in it later.</li>
+      <li><strong>What the browser can reach.</strong> It opens public websites. It is blocked from reaching the family's computer itself and devices on the home network, unless a parent allows a specific one.</li>
+      <li><strong>What stays.</strong> Like any browser, it keeps cookies, sign-ins and its open tabs on the family's computer, so a helper can carry on where it left off. A parent can sign it out or erase it at any time.</li>
+      <li><strong>Who can use it.</strong> Only a parent can turn on a helper's browser. A child can see and control it only for a helper a parent has shared with them, and the websites it opens are not filtered, which is why the app is rated 17+.</li>
+    </ul>
+  </div>
+  <div class="card">
     <h2>Other places data goes</h2>
     <p>Apart from the AI services above, data goes only to:</p>
     <ul>
       <li><strong>Google</strong>, for a connected Google account;</li>
       <li><strong>Apple</strong>, to deliver notifications;</li>
+      <li><strong>the websites you or a helper open</strong> in a helper's browser, which receive what any website receives from a browser;</li>
       <li><strong>Tailscale</strong> or <strong>Cloudflare</strong>, which carry encrypted traffic between your phone and the family's computer when it's reached over the internet (for example, away from home). They pass the connection along and don't keep copies of your conversations.</li>
     </ul>
     <p>Nothing is sent to anyone else.</p>
   </div>
   <div class="card">
     <h2>Where data is kept</h2>
-    <p>Messages, files, helper notes and connected-account tokens stay on the family's own computer at home. Tokens are stored encrypted. The app keeps only what it needs to show your chats and stay signed in, and it keeps sign-in secrets in the iPhone Keychain.</p>
+    <p>Messages, files, helper notes, connected-account tokens and each helper's browser data (cookies, sign-ins and tabs) stay on the family's own computer at home. Tokens are stored encrypted. The app keeps only what it needs to show your chats and stay signed in, and it keeps sign-in secrets in the iPhone Keychain.</p>
   </div>
   <div class="card">
     <h2>Google user data</h2>
