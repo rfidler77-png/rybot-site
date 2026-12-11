@@ -24,7 +24,7 @@
 <main>
   <img src="app-icon.svg" width="56" height="56" alt="">
   <h1>RyBot privacy policy</h1>
-  <p class="meta">Last updated December 8, 2026 · <a href="terms.html">Terms</a></p>
+  <p class="meta">Last updated December 10, 2026 · <a href="terms.html">Terms</a></p>
   <div class="card">
     <h2>What RyBot is</h2>
     <p>RyBot is a private assistant run by the Fidler family on a computer in our home. It is not a public service: only family members invited by the owner can sign in. The RyBot Family iPhone app connects only to that home computer (the family's RyBot server). The app has no accounts or servers of its own, no ads, no analytics or tracking, and no in-app purchases.</p>
@@ -34,12 +34,13 @@
     <ul>
       <li><strong>What you send a helper.</strong> The messages you type, the text of anything you dictate, and any photos or files you choose to add to a message. You enter these in the app, and the app sends them to the family's RyBot server. Dictation is turned into text on your iPhone by Apple's on-device speech recognition; the app doesn't send your voice recording.</li>
       <li><strong>Your answers in chats.</strong> Your answers to a helper's questions and the Quick Replies you tap.</li>
-      <li><strong>Your sign-in.</strong> Your email address (for family members invited by email), the name of each device you pair, and a notification token so your phone can get alerts. These are created when a parent invites you and you sign in.</li>
+      <li><strong>Your sign-in.</strong> Your email address (for family members invited by email), the name of each device you pair, and a notification token so your phone can get alerts. These are created when the person who runs RyBot at home invites you and you sign in.</li>
       <li><strong>What helpers keep.</strong> The family's server stores your conversations. Helpers may also save short notes from earlier chats (their "memory"), for example a preference you mentioned, so they can help you better later.</li>
-      <li><strong>Background a parent writes.</strong> The parent who runs RyBot can write background for the helpers, for example family members' names and preferences.</li>
-      <li><strong>Connected Google accounts (optional).</strong> If a family member connects a Google account, RyBot can read and act on that person's Gmail, Google Calendar and Google Drive, only to do what that person (or a parent, for a child's helpers) asks. Each person connects their own account and can disconnect it at any time.</li>
-      <li><strong>A helper's browser (if a parent turns it on).</strong> A parent can give a helper its own web browser, which runs on the family's computer at home. When you open that browser in the app, the family's computer sends the app live pictures of its pages. If you take control, the taps, scrolls and typing you make go to that browser and to the websites you open in it. Websites you sign in to in that browser keep their usual cookies and sign-ins there, on the family's computer.</li>
-      <li><strong>Reports.</strong> If you report a helper's reply, we keep the reply, your reason, and who reported it, for the parents.</li>
+      <li><strong>Background written at home.</strong> The person who runs RyBot can write background for the helpers, for example family members' names and preferences.</li>
+      <li><strong>Connected Google accounts (optional).</strong> If a family member connects a Google account, RyBot can read and act on that person's Gmail, Google Calendar and Google Drive, only to do what that person asks. Each person connects their own account and can disconnect it at any time.</li>
+      <li><strong>Connected apps (optional).</strong> Any family member can connect other apps, such as Slack, Notion or GitHub, to their own helper conversations, from the app (Settings → Connected Apps) or on the family's computer. The app opens that app's own sign-in page in your browser; RyBot never sees your password. The connection (the app's access token) is held by Composio, a connection service the family's server uses; the family's server keeps only its Composio project key and a session for each person, on the family's computer. Each person's connected apps are their own: a helper uses the apps of the person it is chatting with, and nobody else in the family sees or uses them. When you ask a helper to use a connected app, the request goes through Composio to that app's company. Finance and payment apps are not offered in the phone app.</li>
+      <li><strong>A helper's browser (if the family turns it on).</strong> The computer at home can give a helper its own web browser, which runs on the family's computer at home. When you open that browser in the app, the family's computer sends the app live pictures of its pages. If you take control, the taps, scrolls and typing you make go to that browser and to the websites you open in it. Websites you sign in to in that browser keep their usual cookies and sign-ins there, on the family's computer.</li>
+      <li><strong>Reports.</strong> If you report a helper's reply, we keep the reply, your reason, and who reported it, for the person who runs RyBot.</li>
       <li><strong>Technical data.</strong> To keep RyBot secure and working, the family's server keeps basic records such as the app and computer versions, sign-in and security timestamps, rate-limit counts, and error messages with secrets removed.</li>
     </ul>
     <p>The app doesn't collect your location, contacts, health data, or advertising identifiers, and it never reads anything on your iPhone that you don't choose to send.</p>
@@ -52,7 +53,7 @@
       <li>to keep conversations, so you can pick up where you left off on any family device;</li>
       <li>to save a helper's notes and to name conversations automatically;</li>
       <li>to send you notifications;</li>
-      <li>to show parents reports and items waiting for their approval;</li>
+      <li>to show reports and items waiting for a decision at home;</li>
       <li>to keep RyBot secure and fix problems.</li>
     </ul>
     <p>We don't sell your data, use it for advertising, share it with data brokers, or use it to track you. We don't use it to train AI models.</p>
@@ -65,17 +66,18 @@
       <li>your message, and the photos or files you added to it (when that helper's AI can read them);</li>
       <li>earlier messages in the same conversation, and relevant parts of earlier conversations with that helper;</li>
       <li>your answers to the helper's questions;</li>
-      <li>the helper's instructions, its saved notes, and the background the parent wrote;</li>
+      <li>the helper's instructions, its saved notes, and the background written at home;</li>
       <li>the current date and time on the family's computer;</li>
       <li>if a helper works in its browser or on a computer: what is on that screen (page text and pictures of the page) while the helper works there. This can include pages someone opened, and what they typed, while controlling the helper's browser.</li>
     </ul>
     <p>The family's server may also send recent messages to the same AI service in the background, to save helper notes and to give a conversation a short title.</p>
-    <p><strong>Which AI services.</strong> The parent who runs RyBot chooses an AI service for each helper. The app's permission screen names the service(s) your family's helpers use.</p>
+    <p><strong>Which AI services.</strong> The person who runs RyBot chooses an AI service for each helper. The app's permission screen names the service(s) your family's helpers use.</p>
     <ul>
       <li><strong>Anthropic (Claude)</strong> is the AI service RyBot's helpers use by default, and the one our demo household uses. Anthropic receives the data listed above through its API, processes it to create the response, and handles it under its Commercial Terms and privacy policy. Anthropic's commercial terms say API data isn't used to train its models.</li>
-      <li><strong>Other AI services the parent chooses.</strong> A helper may instead use OpenAI (ChatGPT), Google (Gemini) or another provider. That provider then receives the same kinds of data, for the same purpose. A helper can also use a model running on the family's own computer, which sends nothing outside the home.</li>
+      <li><strong>Other AI services the family chooses.</strong> A helper may instead use OpenAI (ChatGPT), Google (Gemini) or another provider. That provider then receives the same kinds of data, for the same purpose. A helper can also use a model running on the family's own computer, which sends nothing outside the home.</li>
       <li><strong>Google data</strong> (Gmail, Calendar, Drive) is sent to a helper's AI service only when someone asks that helper to use it (for example, "summarize my unread email"), and then only what that request needs.</li>
-      <li><strong>Spoken replies (optional).</strong> If a parent turns on spoken replies, the text of a helper's reply is sent to the voice service the parent chose, to turn it into audio.</li>
+      <li><strong>Connected-app data</strong> (for example a Slack message or a Notion page) is sent to a helper's AI service only when someone asks that helper to use that app (for example, "summarize the Slack thread"), and then only what that request needs.</li>
+      <li><strong>Spoken replies (optional).</strong> If the family turns on spoken replies, the text of a helper's reply is sent to the voice service they chose, to turn it into audio.</li>
     </ul>
     <p><strong>Equal protection.</strong> We send data to AI services only through business or API accounts, under terms that limit how the provider may use it and that require confidentiality and security protections at least as strong as this policy. For example, Anthropic's commercial terms say API data isn't used to train its models. Data is sent over encrypted (HTTPS) connections.</p>
     <p><strong>Stopping sharing.</strong> If you stop sharing in Settings, the app sends nothing more. Data an AI service already received stays under that service's terms. To remove your messages from the family's computer, use Delete my account (below).</p>
@@ -88,9 +90,9 @@
       <li><strong>What the app receives.</strong> Pictures of the browser's pages, sent from the family's computer to the app while you have the view open. The app shows them and doesn't save them; nothing is kept on your iPhone after you leave the view. The family's computer doesn't record the live view.</li>
       <li><strong>The helper's own step record.</strong> When a helper itself works in its browser, the family's computer keeps a record of its steps, with a screenshot of each, so the family can check what it did. It stays on that computer, has size limits (200 MB per conversation), and older records are removed automatically.</li>
       <li><strong>When you take control.</strong> The first time, the app explains what you are controlling. Your taps, scrolls and typing go to the helper's browser on the family's computer and to the websites you open. They are not sent to an AI service at that moment, but the helper (and its AI service, as listed above) can see that browser's pages when it works in it later.</li>
-      <li><strong>What the browser can reach.</strong> It opens public websites. It is blocked from reaching the family's computer itself and devices on the home network, unless a parent allows a specific one.</li>
-      <li><strong>What stays.</strong> Like any browser, it keeps cookies, sign-ins and its open tabs on the family's computer, so a helper can carry on where it left off. A parent can sign it out or erase it at any time.</li>
-      <li><strong>Who can use it.</strong> Only a parent can turn on a helper's browser. A child can see and control it only for a helper a parent has shared with them, and the websites it opens are not filtered, which is why the app is rated 17+.</li>
+      <li><strong>What the browser can reach.</strong> It opens public websites. It is blocked from reaching the family's computer itself and devices on the home network, unless the family allows a specific one at home.</li>
+      <li><strong>What stays.</strong> Like any browser, it keeps cookies, sign-ins and its open tabs on the family's computer, so a helper can carry on where it left off. The family can sign it out or erase it at home at any time.</li>
+      <li><strong>Who can use it.</strong> A helper's browser is turned on at the computer at home. Each person can see and control it only for a helper shared with them, and the websites it opens are not filtered, which is why the app is rated 17+.</li>
     </ul>
   </div>
   <div class="card">
@@ -98,6 +100,7 @@
     <p>Apart from the AI services above, data goes only to:</p>
     <ul>
       <li><strong>Google</strong>, for a connected Google account;</li>
+      <li><strong>Composio</strong> and the apps your family connects (for example Slack or Notion), for those connected apps;</li>
       <li><strong>Apple</strong>, to deliver notifications;</li>
       <li><strong>the websites you or a helper open</strong> in a helper's browser, which receive what any website receives from a browser;</li>
       <li><strong>Tailscale</strong> or <strong>Cloudflare</strong>, which carry encrypted traffic between your phone and the family's computer when it's reached over the internet (for example, away from home). They pass the connection along and don't keep copies of your conversations.</li>
@@ -106,20 +109,21 @@
   </div>
   <div class="card">
     <h2>Where data is kept</h2>
-    <p>Messages, files, helper notes, connected-account tokens and each helper's browser data (cookies, sign-ins and tabs) stay on the family's own computer at home. Tokens are stored encrypted. The app keeps only what it needs to show your chats and stay signed in, and it keeps sign-in secrets in the iPhone Keychain.</p>
+    <p>Messages, files, helper notes, Google account tokens and each helper's browser data (cookies, sign-ins and tabs) stay on the family's own computer at home. Tokens are stored encrypted. Tokens for other connected apps (Slack, Notion and so on) are held by Composio for the family's project, as described above. The app keeps only what it needs to show your chats and stay signed in, and it keeps sign-in secrets in the iPhone Keychain.</p>
   </div>
   <div class="card">
     <h2>Google user data</h2>
     <p>RyBot's use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. Google user data is used only to provide the feature the person asked for, is not used to train AI models, and reaches an AI service only as described above.</p>
   </div>
   <div class="card">
-    <h2>Children</h2>
-    <p>Kids can use RyBot only after a parent invites them. Kids see the same AI permission screen as everyone else and can tap Don't Allow; we encourage them to ask a parent if they aren't sure. Parents can see the family's helpers and conversations, choose which AI service each helper uses, receive reports of helper replies, approve anything that spends money, and remove a child's account.</p>
+    <h2>Family accounts</h2>
+    <p>Only people invited by whoever runs RyBot at home can sign in, and each has their own account with their own chats and connected apps. The person who runs RyBot at home can see the family's helpers and conversations, choose which AI service each helper uses, receive reports of helper replies, and remove an account. Everyone sees the same AI permission screen and can tap Don't Allow. RyBot Family is rated 17+.</p>
   </div>
   <div class="card">
     <h2>Deleting your account and data</h2>
-    <p>In the app, go to <strong>Settings → Delete my account</strong>. This signs out every device signed in as you and removes their notification tokens. It disconnects your Google accounts (revoking RyBot's access at Google) and removes you from the family's sign-in list. It deletes the helpers only you could see, along with all their conversations, and deletes the conversations only you wrote in. Each of your messages in shared family conversations is replaced with "Message removed". Reports you made stay for the parents without your name. The owner runs RyBot on their own computer, so they remove their data by removing RyBot from that computer.</p>
+    <p>In the app, go to <strong>Settings → Delete my account</strong>. This signs out every device signed in as you and removes their notification tokens. It disconnects your Google accounts (revoking RyBot's access at Google) and removes you from the family's sign-in list. It deletes the helpers only you could see, along with all their conversations, and deletes the conversations only you wrote in. Each of your messages in shared family conversations is replaced with "Message removed". Reports you made stay for the person who runs RyBot without your name. The owner runs RyBot on their own computer, so they remove their data by removing RyBot from that computer.</p>
     <p>You can also disconnect your Google account in RyBot under your profile, or at myaccount.google.com/permissions.</p>
+    <p>Deleting your account also disconnects the apps you connected (they are removed at Composio and at the app), and forgets your connected-apps session. The household's original connections on the family's computer are not affected.</p>
   </div>
   <div class="card">
     <h2>Changes</h2>
