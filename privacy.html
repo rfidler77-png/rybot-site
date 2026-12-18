@@ -24,7 +24,7 @@
 <main>
   <img src="app-icon.svg" width="56" height="56" alt="">
   <h1>RyBot privacy policy</h1>
-  <p class="meta">Last updated December 10, 2026 · <a href="terms.html">Terms</a></p>
+  <p class="meta">Last updated December 17, 2026 · <a href="terms.html">Terms</a></p>
   <div class="card">
     <h2>What RyBot is</h2>
     <p>RyBot is a private assistant run by the Fidler family on a computer in our home. It is not a public service: only family members invited by the owner can sign in. The RyBot Family iPhone app connects only to that home computer (the family's RyBot server). The app has no accounts or servers of its own, no ads, no analytics or tracking, and no in-app purchases.</p>
@@ -34,7 +34,8 @@
     <ul>
       <li><strong>What you send a helper.</strong> The messages you type, the text of anything you dictate, and any photos or files you choose to add to a message. You enter these in the app, and the app sends them to the family's RyBot server. Dictation is turned into text on your iPhone by Apple's on-device speech recognition; the app doesn't send your voice recording.</li>
       <li><strong>Your answers in chats.</strong> Your answers to a helper's questions and the Quick Replies you tap.</li>
-      <li><strong>Your sign-in.</strong> Your email address (for family members invited by email), the name of each device you pair, and a notification token so your phone can get alerts. These are created when the person who runs RyBot at home invites you and you sign in.</li>
+      <li><strong>Your sign-in (Apple, Google, or emailed code).</strong> Your email address (for family members invited by email), the name of each device you pair, and a notification token so your phone can get alerts. You can sign in using Sign in with Apple (verified directly against Apple's public signing keys), or through WorkOS AuthKit (Sign in with Google or a one-time emailed code). WorkOS processes your sign-in email and verification code to authenticate you and returns your verified email to your home's RyBot server; your password is never shared with RyBot.</li>
+      <li><strong>Personal encrypted vaults (optional).</strong> If you save website logins or personal secrets for your own helpers, each person's vault is stored in its own encrypted file on the home's computer, sealed under its own key. A helper can only use logins from its owner's personal vault, and other members cannot read your vault.</li>
       <li><strong>What helpers keep.</strong> The family's server stores your conversations. Helpers may also save short notes from earlier chats (their "memory"), for example a preference you mentioned, so they can help you better later.</li>
       <li><strong>Background written at home.</strong> The person who runs RyBot can write background for the helpers, for example family members' names and preferences.</li>
       <li><strong>Connected Google accounts (optional).</strong> If a family member connects a Google account, RyBot can read and act on that person's Gmail, Google Calendar and Google Drive, only to do what that person asks. Each person connects their own account and can disconnect it at any time.</li>
